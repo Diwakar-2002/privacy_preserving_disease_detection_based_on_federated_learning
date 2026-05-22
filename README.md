@@ -95,5 +95,5 @@ git init
 git add README.md
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/Abhi11341413/Federated-Learning-based-Agriguard.git
+git remote add origin [https://github.com/Abhi11341413/Federated-Learning-based-Agriguard.git](https://github.com/Diwakar-2002/privacy_preserving_disease_detection_based_on_federated_learning)
 git push -u origin main
